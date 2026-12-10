@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-09T20:26:21.611740Z",
+  "lastUpdated": "2026-12-10T22:16:58.987445Z",
   "providers": [
     {
       "name": "AWS Bedrock",
-      "lastUpdated": "2026-12-09T20:25:58.914248Z",
+      "lastUpdated": "2026-12-10T22:16:44.547372Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Anthropic",
-      "lastUpdated": "2026-12-09T20:25:59.481770Z",
+      "lastUpdated": "2026-12-10T22:16:45.222788Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -91,7 +91,7 @@
     },
     {
       "name": "Azure OpenAI",
-      "lastUpdated": "2026-12-09T20:26:03.485025Z",
+      "lastUpdated": "2026-12-10T22:16:48.936967Z",
       "models": [
         {
           "name": "GPT-4o",
@@ -128,7 +128,7 @@
     },
     {
       "name": "Cursor",
-      "lastUpdated": "2026-12-09T20:26:01.571773Z",
+      "lastUpdated": "2026-12-10T22:16:47.395423Z",
       "models": [
         {
           "name": "Cursor Pro",
@@ -145,7 +145,7 @@
     },
     {
       "name": "GCP Vertex AI",
-      "lastUpdated": "2026-12-09T20:26:02.048790Z",
+      "lastUpdated": "2026-12-10T22:16:47.961293Z",
       "models": [
         {
           "name": "Gemini 4 Neon",
@@ -1457,7 +1457,7 @@
     },
     {
       "name": "GitHub Copilot",
-      "lastUpdated": "2026-12-09T20:26:00.837879Z",
+      "lastUpdated": "2026-12-10T22:16:46.776923Z",
       "models": [
         {
           "name": "GitHub Copilot (Individual)",
@@ -1485,7 +1485,7 @@
     },
     {
       "name": "OpenAI",
-      "lastUpdated": "2026-12-09T20:26:00.367050Z",
+      "lastUpdated": "2026-12-10T22:16:46.375915Z",
       "models": [
         {
           "name": "GPT-4o",
