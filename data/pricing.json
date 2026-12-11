@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-10T22:16:58.987445Z",
+  "lastUpdated": "2026-12-11T23:09:16.836023Z",
   "providers": [
     {
       "name": "AWS Bedrock",
-      "lastUpdated": "2026-12-10T22:16:44.547372Z",
+      "lastUpdated": "2026-12-11T23:08:52.965466Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Anthropic",
-      "lastUpdated": "2026-12-10T22:16:45.222788Z",
+      "lastUpdated": "2026-12-11T23:08:53.483386Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -91,7 +91,7 @@
     },
     {
       "name": "Azure OpenAI",
-      "lastUpdated": "2026-12-10T22:16:48.936967Z",
+      "lastUpdated": "2026-12-11T23:08:57.767742Z",
       "models": [
         {
           "name": "GPT-4o",
@@ -128,7 +128,7 @@
     },
     {
       "name": "Cursor",
-      "lastUpdated": "2026-12-10T22:16:47.395423Z",
+      "lastUpdated": "2026-12-11T23:08:55.834214Z",
       "models": [
         {
           "name": "Cursor Pro",
@@ -145,7 +145,7 @@
     },
     {
       "name": "GCP Vertex AI",
-      "lastUpdated": "2026-12-10T22:16:47.961293Z",
+      "lastUpdated": "2026-12-11T23:08:56.440442Z",
       "models": [
         {
           "name": "Gemini 4 Neon",
@@ -164,8 +164,8 @@
           ]
         },
         {
-          "name": "Gemini 4 Neon Cyber",
-          "modelId": "gemini-4-neon-cyber",
+          "name": "Gemini 4 Neon Cyber Permissive",
+          "modelId": "gemini-4-neon-cyber-permissive",
           "pricing": {
             "inputTokens": 3.0,
             "outputTokens": 0.15,
@@ -1457,7 +1457,7 @@
     },
     {
       "name": "GitHub Copilot",
-      "lastUpdated": "2026-12-10T22:16:46.776923Z",
+      "lastUpdated": "2026-12-11T23:08:54.952658Z",
       "models": [
         {
           "name": "GitHub Copilot (Individual)",
@@ -1485,7 +1485,7 @@
     },
     {
       "name": "OpenAI",
-      "lastUpdated": "2026-12-10T22:16:46.375915Z",
+      "lastUpdated": "2026-12-11T23:08:54.468481Z",
       "models": [
         {
           "name": "GPT-4o",
