@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-15T01:13:26.641970Z",
+  "lastUpdated": "2026-12-16T02:08:11.142830Z",
   "providers": [
     {
       "name": "AWS Bedrock",
-      "lastUpdated": "2026-12-15T01:13:04.933932Z",
+      "lastUpdated": "2026-12-16T02:07:56.038801Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Anthropic",
-      "lastUpdated": "2026-12-15T01:13:05.397582Z",
+      "lastUpdated": "2026-12-16T02:07:56.632879Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -91,7 +91,7 @@
     },
     {
       "name": "Azure OpenAI",
-      "lastUpdated": "2026-12-15T01:13:08.461290Z",
+      "lastUpdated": "2026-12-16T02:08:01.089321Z",
       "models": [
         {
           "name": "GPT-4o",
@@ -128,7 +128,7 @@
     },
     {
       "name": "Cursor",
-      "lastUpdated": "2026-12-15T01:13:06.947528Z",
+      "lastUpdated": "2026-12-16T02:07:59.071023Z",
       "models": [
         {
           "name": "Cursor Pro",
@@ -145,7 +145,7 @@
     },
     {
       "name": "GCP Vertex AI",
-      "lastUpdated": "2026-12-15T01:13:07.487192Z",
+      "lastUpdated": "2026-12-16T02:07:59.735750Z",
       "models": [
         {
           "name": "Gemini 4 Neon",
@@ -1373,6 +1373,34 @@
           "name": "Gemini Embedding",
           "modelId": "gemini-embedding",
           "pricing": {
+            "inputTokens": 0.1,
+            "outputTokens": 0.11,
+            "unit": "per 1K tokens",
+            "currency": "USD"
+          },
+          "regions": [
+            "us-central1",
+            "europe-west1"
+          ]
+        },
+        {
+          "name": "Gemini Decision",
+          "modelId": "gemini-decision",
+          "pricing": {
+            "inputTokens": 0.18,
+            "outputTokens": 0.198,
+            "unit": "per 1K tokens",
+            "currency": "USD"
+          },
+          "regions": [
+            "us-central1",
+            "europe-west1"
+          ]
+        },
+        {
+          "name": "Gemini RoboticsShow",
+          "modelId": "gemini-roboticsshow",
+          "pricing": {
             "inputTokens": 1.0,
             "outputTokens": 0.1,
             "unit": "per 1K tokens",
@@ -1471,7 +1499,7 @@
     },
     {
       "name": "GitHub Copilot",
-      "lastUpdated": "2026-12-15T01:13:06.396434Z",
+      "lastUpdated": "2026-12-16T02:07:58.183686Z",
       "models": [
         {
           "name": "GitHub Copilot (Individual)",
@@ -1499,7 +1527,7 @@
     },
     {
       "name": "OpenAI",
-      "lastUpdated": "2026-12-15T01:13:06.023762Z",
+      "lastUpdated": "2026-12-16T02:07:57.627943Z",
       "models": [
         {
           "name": "GPT-4o",
