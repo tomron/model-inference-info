@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-18T12:22:56.134641Z",
+  "lastUpdated": "2026-12-19T11:46:31.944492Z",
   "providers": [
     {
       "name": "AWS Bedrock",
-      "lastUpdated": "2026-12-18T12:22:42.580908Z",
+      "lastUpdated": "2026-12-19T11:46:08.537826Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Anthropic",
-      "lastUpdated": "2026-12-18T12:22:43.129708Z",
+      "lastUpdated": "2026-12-19T11:46:09.132296Z",
       "models": [
         {
           "name": "Claude 3.5 Sonnet",
@@ -91,7 +91,7 @@
     },
     {
       "name": "Azure OpenAI",
-      "lastUpdated": "2026-12-18T12:22:46.081504Z",
+      "lastUpdated": "2026-12-19T11:46:12.785848Z",
       "models": [
         {
           "name": "GPT-4o",
@@ -128,7 +128,7 @@
     },
     {
       "name": "Cursor",
-      "lastUpdated": "2026-12-18T12:22:44.770195Z",
+      "lastUpdated": "2026-12-19T11:46:11.200317Z",
       "models": [
         {
           "name": "Cursor Pro",
@@ -145,7 +145,7 @@
     },
     {
       "name": "GCP Vertex AI",
-      "lastUpdated": "2026-12-18T12:22:45.191854Z",
+      "lastUpdated": "2026-12-19T11:46:11.670293Z",
       "models": [
         {
           "name": "Gemini 4 Neon",
@@ -182,6 +182,22 @@
         {
           "name": "Gemini 4 Hydrogen",
           "modelId": "gemini-4-hydrogen",
+          "pricing": {
+            "inputTokens": 1.5,
+            "outputTokens": 0.075,
+            "unit": "per 1K tokens",
+            "currency": "USD"
+          },
+          "regions": [
+            "us-central1",
+            "us-east4",
+            "europe-west1",
+            "asia-southeast1"
+          ]
+        },
+        {
+          "name": "Gemini Helium",
+          "modelId": "gemini-helium",
           "pricing": {
             "inputTokens": 1.5,
             "outputTokens": 0.075,
@@ -249,6 +265,22 @@
           "pricing": {
             "inputTokens": 4.0,
             "outputTokens": 0.2,
+            "unit": "per 1K tokens",
+            "currency": "USD"
+          },
+          "regions": [
+            "us-central1",
+            "us-east4",
+            "europe-west1",
+            "asia-southeast1"
+          ]
+        },
+        {
+          "name": "Gemini Titanium",
+          "modelId": "gemini-titanium",
+          "pricing": {
+            "inputTokens": 6.0,
+            "outputTokens": 0.3,
             "unit": "per 1K tokens",
             "currency": "USD"
           },
@@ -900,6 +932,22 @@
           ]
         },
         {
+          "name": "Gemini 4 HydrogenGemini Helium",
+          "modelId": "gemini-4-hydrogengemini-helium",
+          "pricing": {
+            "inputTokens": 1.5,
+            "outputTokens": 1.5,
+            "unit": "per 1K tokens",
+            "currency": "USD"
+          },
+          "regions": [
+            "us-central1",
+            "us-east4",
+            "europe-west1",
+            "asia-southeast1"
+          ]
+        },
+        {
           "name": "Gemini 4 Carbon*Gemini 4 Carbon Cyber Permissive",
           "modelId": "gemini-4-carbon*gemini-4-carbon-cyber-permissive",
           "pricing": {
@@ -1095,6 +1143,34 @@
           "pricing": {
             "inputTokens": 3.0,
             "outputTokens": 0.15,
+            "unit": "per 1K tokens",
+            "currency": "USD"
+          },
+          "regions": [
+            "us-central1",
+            "europe-west1"
+          ]
+        },
+        {
+          "name": "Gemini HeliumInput",
+          "modelId": "gemini-heliuminput",
+          "pricing": {
+            "inputTokens": 1.5,
+            "outputTokens": 0.075,
+            "unit": "per 1K tokens",
+            "currency": "USD"
+          },
+          "regions": [
+            "us-central1",
+            "europe-west1"
+          ]
+        },
+        {
+          "name": "Gemini TitaniumInput",
+          "modelId": "gemini-titaniuminput",
+          "pricing": {
+            "inputTokens": 6.0,
+            "outputTokens": 0.3,
             "unit": "per 1K tokens",
             "currency": "USD"
           },
@@ -1499,7 +1575,7 @@
     },
     {
       "name": "GitHub Copilot",
-      "lastUpdated": "2026-12-18T12:22:44.156651Z",
+      "lastUpdated": "2026-12-19T11:46:10.330224Z",
       "models": [
         {
           "name": "GitHub Copilot (Individual)",
@@ -1527,7 +1603,7 @@
     },
     {
       "name": "OpenAI",
-      "lastUpdated": "2026-12-18T12:22:43.810706Z",
+      "lastUpdated": "2026-12-19T11:46:09.875953Z",
       "models": [
         {
           "name": "GPT-4o",
